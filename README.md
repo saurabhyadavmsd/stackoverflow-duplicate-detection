@@ -4,6 +4,9 @@ A Python implementation of **DupPredictor**, which retrieves the top-k most like
 
 The approach follows Zhang et al., *Multi-Factor Duplicate Question Detection in Stack Overflow*, Journal of Computer Science and Technology, 2015.
 
+![Demo: top-3 duplicate candidates with their factor scores](docs/demo.png)
+
+
 ## How it works
 
 For a new question, every indexed question gets four scores:
