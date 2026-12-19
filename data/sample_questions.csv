@@ -1,0 +1,35 @@
+id,title,body,tags,duplicate_of
+1,How do I reverse a list in Python?,"<p>I have a list like [1, 2, 3] and want it in reverse order. What is the simplest way to reverse a list?</p>",<python><list>,
+2,How to merge two dictionaries in a single expression in Python?,"<p>I have two dicts and want a new dict containing the keys and values of both, with the second overriding the first.</p>",<python><dictionary><merge>,
+3,What does the yield keyword do in Python?,"<p>I see yield used inside functions instead of return. What does it do and how are generators created?</p>",<python><generator><yield>,
+4,How to check if a file exists in Python without exceptions?,"<p>I want to check whether a file exists on disk before opening it, without using try/except.</p>",<python><file><exists>,
+5,How do I sort a dictionary by value?,"<p>I have a dictionary mapping names to scores and want the items sorted by score.</p>",<python><sorting><dictionary>,
+6,How to remove a specific item from an array in JavaScript?,"<p>I have an array of numbers and need to delete one element by its value. Is there an array.remove method?</p>",<javascript><arrays>,
+7,How do I return the response from an asynchronous call?,"<p>My function makes an AJAX request with fetch, but it returns undefined instead of the data. How do I get the result of an async call?</p>",<javascript><asynchronous><ajax><promise>,
+8,What is the difference between let and var in JavaScript?,"<p>ES6 introduced let. How does it differ from var in terms of scope and hoisting?</p>",<javascript><scope><ecmascript-6>,
+9,How do I redirect to another webpage with JavaScript?,"<p>How can I send the user from one page to another page using JavaScript or jQuery?</p>",<javascript><jquery><redirect>,
+10,How to deep clone an object in JavaScript?,"<p>Assigning an object copies the reference. What is the most efficient way to make a deep copy of an object?</p>",<javascript><object><clone>,
+11,Why is processing a sorted array faster than an unsorted array?,"<p>A loop that sums values above a threshold runs much faster when the array is sorted first. Why?</p>",<java><c++><performance><branch-prediction>,
+12,What is a NullPointerException and how do I fix it?,"<p>My Java program crashes with java.lang.NullPointerException. What causes it and how can I prevent it?</p>",<java><nullpointerexception>,
+13,How do I compare strings in Java?,"<p>I used == to compare two strings and it sometimes fails. Should I use equals instead?</p>",<java><string><equality>,
+14,How to undo the most recent local commits in Git?,"<p>I accidentally committed the wrong files to Git but have not pushed yet. How do I undo those commits?</p>",<git><undo><git-commit>,
+15,How do I delete a Git branch locally and remotely?,"<p>I want to remove a branch both from my local repository and from the remote on GitHub.</p>",<git><branch><git-push>,
+16,How to select rows from a DataFrame based on column values?,"<p>In pandas, how do I filter a DataFrame to keep only rows where a column equals some value?</p>",<python><pandas><dataframe>,
+17,How to change the order of DataFrame columns?,"<p>I added a new column to a pandas DataFrame and it appears last. How can I move it to the front?</p>",<python><pandas><dataframe>,
+18,How to center a div horizontally and vertically with CSS?,"<p>I want a box in the exact middle of the page. What CSS should I use?</p>",<html><css><centering>,
+19,What is the difference between INNER JOIN and OUTER JOIN in SQL?,"<p>When should I use an inner join versus a left or full outer join?</p>",<sql><join><inner-join><outer-join>,
+20,How to prevent SQL injection in PHP?,"<p>User input is inserted directly into my SQL query. How can I protect against SQL injection attacks?</p>",<php><mysql><sql><security><sql-injection>,
+21,Python: best way to reverse the order of a list,"<p>Given a Python list of strings, how can I get the elements backwards? Is there a built-in reverse function?</p>",<python><list><reverse>,1
+22,Combine two dicts into one in Python,"<p>What is the cleanest way to merge dictionary a and dictionary b so that b's values win when keys clash?</p>",<python><dictionary>,2
+23,Understanding generators and the yield statement,"<p>Can someone explain what yield does inside a Python function and how a generator differs from returning a list?</p>",<python><generator>,3
+24,Check whether a path exists in Python,"<p>Before reading a file I need to know if it exists. Which function checks whether a file path exists?</p>",<python><file>,4
+25,Delete an element from a JavaScript array by value,"<p>How can I remove one item from an array if I know its value but not its index?</p>",<javascript><arrays>,6
+26,Function returns undefined after fetch request,"<p>I use fetch to call an API and return the data from my function, but the caller always gets undefined. How do I return the async response?</p>",<javascript><promise><fetch-api>,7
+27,Java string comparison with == or equals(),"<p>Comparing two strings with == gives false even though they contain the same text. How should strings be compared in Java?</p>",<java><string>,13
+28,Revert a git commit that has not been pushed,"<p>I made a commit locally by mistake. How can I undo the last commit in git and keep my changes?</p>",<git><git-commit>,14
+29,Filter pandas DataFrame rows by a column value,"<p>How do I select only the rows of a DataFrame where the city column equals Berlin?</p>",<python><pandas>,16
+30,Inner join vs left outer join explained,"<p>What is the difference between INNER JOIN and LEFT OUTER JOIN and which rows does each return?</p>",<sql><join>,19
+31,How do I get the current time in Python?,"<p>What module or function gives me the current date and time in Python?</p>",<python><datetime>,
+32,How to read a file line by line in Python?,"<p>I want to process a large text file one line at a time without loading everything into memory.</p>",<python><file><io>,
+33,Make a deep copy of a JS object,"<p>Changing my copied object also changes the original one. How do I clone an object deeply in JavaScript?</p>",<javascript><object>,10
+34,Sorting a Python dict by its values,"<p>How do I order the entries of a dictionary by their values instead of their keys?</p>",<python><dictionary><sorting>,5
